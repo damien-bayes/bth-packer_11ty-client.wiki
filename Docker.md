@@ -1,6 +1,8 @@
-# Docker Commands
+# Docker
 
 Docker plays an essential part on the Baythium Packer and if you are familiar with it you CAN use the following commands for getting the ball rolling.
+
+## Commands
 
 ###### Variant 1
 
