@@ -1,4 +1,4 @@
-# Baythium Packages
+# Baythium Github Packages
 
 ```bash
 # Update packages from the repositories (Optional)
